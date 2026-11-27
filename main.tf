@@ -25,21 +25,21 @@ variable "instances" {
   }))
 
   default = {
-    "master" = {
+    "jenkins-server-01" = {
       machine_type = "e2-standard-2"
-      disk_size    = 48
+      disk_size    = 50
       disk_type    = "pd-balanced"
       image        = "ubuntu-os-cloud/ubuntu-2404-lts-amd64"
 
     }
 
-    worker1 = {
+    sonarqube-server-02 = {
       machine_type = "e2-standard-2"
       disk_size    = 28
       disk_type    = "pd-balanced"
       image        = "ubuntu-os-cloud/ubuntu-2404-lts-amd64"
     }
-    worker2 = {
+    nexus-server-03 = {
       machine_type = "e2-medium"
       disk_size    = 28
       disk_type    = "pd-balanced"
